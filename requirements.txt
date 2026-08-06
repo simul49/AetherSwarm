@@ -1,0 +1,32 @@
+# AetherSwarm - Edge-Native Autonomous Swarm Robotics Platform
+# ====================================================================
+# Core dependencies for simulation and production deployment
+
+# --- Core Runtime ---
+wasmtime>=14.0.0                    # Wasm runtime for sandboxed behaviors (Python bindings)
+numpy>=1.24.0                       # Vector math
+pydantic>=2.0.0                     # Data validation & schemas
+
+# --- P2P Mesh Network ---
+# eclipse-zenoh>=0.11.0             # Uncomment when Zenoh Python bindings available
+# For now, use simulated mesh (built-in)
+
+# --- Spatial Vector Memory ---
+# qdrant-client>=1.7.0              # Uncomment when Qdrant is available
+# For now, use in-memory vector store (built-in)
+
+# --- Simulation & Visualization ---
+matplotlib>=3.7.0                   # 2D plotting
+pillow>=10.0.0                      # Image processing
+numpy>=1.24.0                       # (already listed, but required)
+
+# --- Web Dashboard ---
+fastapi>=0.104.0                    # REST API server
+uvicorn[standard]>=0.24.0          # ASGI server
+websockets>=12.0                    # Real-time WebSocket updates
+
+# --- Development & Testing ---
+pytest>=7.4.0                       # Testing framework
+pytest-asyncio>=0.21.0             # Async test support
+black>=23.0.0                       # Code formatter
+ruff>=0.1.0                         # Linter
