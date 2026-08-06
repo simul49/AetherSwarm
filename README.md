@@ -16,23 +16,23 @@ Imagine deploying 16–50 autonomous robots into disaster zones, agricultural fi
 6. Infrastructure-Free Operation – Continues functioning with limited or no internet connectivity.
 
 🌍 Applications
-🚑 Disaster Search & Rescue
-🌾 Precision Agriculture
-⛏️ Mining & Industrial Inspection
-🏭 Smart Manufacturing
-🛡️ Defense & Security
-🌊 Environmental Monitoring
-🚁 Autonomous Exploration Missions
+1. 🚑 Disaster Search & Rescue
+2. 🌾 Precision Agriculture
+3. ⛏️ Mining & Industrial Inspection
+4. 🏭 Smart Manufacturing
+5. 🛡️ Defense & Security
+6. 🌊 Environmental Monitoring
+7. 🚁 Autonomous Exploration Missions
 
 💡 Why AetherSwarm?
 Traditional robotic fleets often depend on centralized coordination, creating a single point of failure. AetherSwarm eliminates this limitation by embracing decentralized swarm intelligence.
-✅ Fully decentralized architecture
-✅ No cloud dependency
-✅ No single point of failure
-✅ Self-organizing autonomous agents
-✅ Fault-tolerant collaboration
-✅ Scalable swarm coordination
-✅ Edge-first AI intelligence
+1. ✅ Fully decentralized architecture
+2. ✅ No cloud dependency
+3. ✅ No single point of failure
+4. ✅ Self-organizing autonomous agents
+5. ✅ Fault-tolerant collaboration
+6. ✅ Scalable swarm coordination
+7. ✅ Edge-first AI intelligence
 
 AetherSwarm represents the convergence of Swarm Robotics, Edge AI, Distributed Systems, Multi-Agent Intelligence, and Autonomous Computing—bringing us closer to robotic ecosystems that are adaptive, resilient, and capable of solving complex real-world challenges without centralized infrastructure.
 The future of robotics isn't a single powerful machine.
