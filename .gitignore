@@ -31,3 +31,7 @@ Thumbs.db
 # Virtual env
 venv/
 .venv/
+
+# Project local
+.codebuddy/memory/
+unpacked_prd/
