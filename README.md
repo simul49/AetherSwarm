@@ -41,6 +41,10 @@ It's an intelligent swarm working together.
 
 I'd love to hear your thoughts from researchers, robotics engineers, and AI enthusiasts. What real-world application would you like to see built with decentralized swarm intelligence?
 
+## 🔥 Demo
+
+<video src="docs/assets/AetherSwarm%20-Demo.mp4" controls width="100%"></video>
+
 ## Architecture
 
 ```
@@ -72,10 +76,6 @@ python main.py --scenario flocking_demo --duration 10
 # Run with dashboard
 python main.py --scenario disaster_response --dashboard
 ```
-
-## Demo
-
-<video src="docs/assets/AetherSwarm%20-Demo.mp4" controls width="100%"></video>
 
 ## CLI Options
 
