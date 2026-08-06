@@ -73,6 +73,18 @@ python main.py --scenario flocking_demo --duration 10
 python main.py --scenario disaster_response --dashboard
 ```
 
+## Demo
+
+https://github.com/user-attachments/assets/PLACEHOLDER
+
+> Replace the above URL with your uploaded demo video link.  
+> **How to add your video:**
+> 1. Drag & drop an `.mp4` into a GitHub issue/comment → copy the generated `user-attachments` URL
+> 2. Or place your video at `docs/assets/demo.mp4` in this repo and use:
+>    ```html
+>    <video src="docs/assets/demo.mp4" controls width="100%"></video>
+>    ```
+
 ## CLI Options
 
 | Flag | Short | Description |
