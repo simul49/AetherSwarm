@@ -43,7 +43,7 @@ I'd love to hear your thoughts from researchers, robotics engineers, and AI enth
 
 ## 🔥 Demo
 
-<video src="docs/assets/AetherSwarm-Demo.mp4" controls width="100%"></video>
+<video src="https://raw.githubusercontent.com/simul49/AetherSwarm/master/docs/assets/AetherSwarm-Demo.mp4" controls width="100%"></video>
 
 ## Architecture
 
