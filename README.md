@@ -41,11 +41,12 @@ It's an intelligent swarm working together.
 
 I'd love to hear your thoughts from researchers, robotics engineers, and AI enthusiasts. What real-world application would you like to see built with decentralized swarm intelligence?
 
-## 🔥 Demo
+## 🔥AetherSwarm - Demo 
+
+https://github.com/user-attachments/assets/42712fe4-d68f-42ee-a8a5-99bc3f14ff41
 
 
 
-https://github.com/user-attachments/assets/c4d88291-6c22-4280-a44d-b98e5820fa73
 
 
 
